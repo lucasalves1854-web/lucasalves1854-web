@@ -55,7 +55,7 @@ Além das aulas, ajudo a organizar e acompanhar:
 
 ## 📜 Certificações e formação
 
-- ☁️ **AWS Certified Cloud Practitioner**
+- ☁️ **AWS Certified Cloud Practitioner** Validade 2027
 - 🌐 **Certificação em Redes** — SENAI
 - 🎓 **Formação em Gestão de TI** — 2021
 
