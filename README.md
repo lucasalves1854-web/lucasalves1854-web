@@ -34,10 +34,11 @@ Trabalho com conteúdos de:
 | | Disciplina |
 |:-:|---|
 | 🌐 | Redes |
+| ☁️ | Nuvem |
 | 🤖 | Inteligência Artificial |
 | 🧑‍💼 | Carreiras e Competências |
 | ☁️ | Nuvem para Banco de Dados |
-| ☁️ | Nuvem |
+
 ---
 
 ## 🧭 Na coordenação
@@ -47,7 +48,7 @@ Além das aulas, ajudo a organizar e acompanhar:
 - 📂 Projetos acadêmicos
 - 🎤 Palestras e eventos
 - 🏢 Visitas técnicas
-- 💻 Atividades do curso de Desenvolvimento de Sistemas
+- 💻 Atividades do curso de Desenvolvimento de Sistemas e Ciência de dados
 - 🧑‍🏫 Orientação acadêmica
 - 🚀 Apoio aos estudantes na busca por estágio
 
