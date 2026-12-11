@@ -20,8 +20,8 @@ Sou **Professor e Coordenador de Tecnologia** nos cursos técnicos de **Desenvol
 Gosto de unir sala de aula e tecnologia: ensinar redes, nuvem e IA de um jeito prático, e ajudar a galera a dar os primeiros passos na carreira em TI. ☁️
 
 🏫 **Onde atuo**
-- EE Major Telmo Coelho Filho
-- EE Newton Espírito Santo Ayres
+- Escola Estadual Major Telmo Coelho Filho
+- Escola Estadual Newton Espírito Santo Ayres
 
 💼 **Atualmente:** Professor de Tecnologia na **SEDUC**
 
