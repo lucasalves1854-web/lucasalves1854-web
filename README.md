@@ -58,6 +58,7 @@ Trabalho com conteúdos de:
 - 💼 **6 alunos encaminhados para estágio** pelo programa **BEEM**
 - 🏢 **Visitas técnicas** à **Oracle** e à **GFT do Brasil**, aproximando os alunos do mercado de tecnologia
 - 💡 **Projeto multidisciplinar "Empreendedorismo na Tecnologia"** — E.E. Major Telmo Coelho Filho
+
 ---
 
 ## 📜 Certificações e formação
