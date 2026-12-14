@@ -43,7 +43,6 @@ Trabalho com conteúdos de:
 
 ## 🧭 Na coordenação
 
-Além das aulas, organizo e acompanho:
 
 - 📂 Projetos acadêmicos
 - 🎤 Palestras e eventos
