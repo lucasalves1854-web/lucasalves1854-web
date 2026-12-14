@@ -64,18 +64,17 @@ Trabalho com conteúdos de:
 - ☁️ **Graduado do AWS re/Start** — 2024
 - 🌐 **Cisco CCNA: Introdução a Redes** — 2023
 - 🌩️ **Google Cloud – Implementar balanceamento de carga no Compute Engine** — 2024
-- 🌐 **Certificação em Redes** — SENAI
+- 🌐 **Técnico em Redes de Computadores** — SENAI
 - 🎓 **Formação em Gestão de TI** — 2021
 
 <p align="center">
   <a href="https://www.credly.com/users/lucas-alves.c9820f20/badges"><img src="https://img.shields.io/badge/Ver%20todas%20no%20Credly-232F3E?style=for-the-badge&logo=credly&logoColor=FF9900" alt="Credly" /></a>
 </p>
 
-📚 Estudando agora
+### 📚 Estudando agora
 
- AWS Certified Solutions Architect – Associate — próximo passo na trilha AWS
- 
- Inteligência Artificial — aplicações práticas de IA na educação e na nuvem
+-  **AWS Certified Solutions Architect – Associate** — próximo passo na trilha AWS
+-  **Inteligência Artificial** — aplicações práticas de IA na educação e na nuvem
 
 ---
 
