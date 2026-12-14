@@ -37,7 +37,7 @@ Trabalho com conteúdos de:
 | ☁️ | Nuvem |
 | 🤖 | Inteligência Artificial |
 | 🧑‍💼 | Carreiras e Competências |
-| ☁️ | Nuvem para Banco de Dados |
+| 🗄️ | Nuvem para Banco de Dados |
 
 ---
 
@@ -47,7 +47,7 @@ Trabalho com conteúdos de:
 - 📂 Projetos acadêmicos
 - 🎤 Palestras e eventos
 - 🏢 Visitas técnicas
-- 💻 Atividades do curso de Desenvolvimento de Sistemas e Ciência de dados
+- 💻 Atividades do curso de Desenvolvimento de Sistemas e Ciência de Dados
 - 🧑‍🏫 Orientação acadêmica
 - 🚀 Apoio aos estudantes na busca por estágio
 
