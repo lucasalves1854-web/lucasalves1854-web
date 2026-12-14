@@ -106,6 +106,13 @@ Trabalho com conteúdos de:
 </p>
 
 ---
+## 📈 Estatísticas no GitHub
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lucasalves1854-web&show_icons=true&locale=pt-br&hide_border=true&bg_color=232F3E&title_color=FF9900&icon_color=FF9900&text_color=FFFFFF" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://streak-stats.demolab.com?user=lucasalves1854-web&locale=pt_BR&hide_border=true&background=232F3E&ring=FF9900&fire=FF9900&currStreakLabel=FF9900&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=CCCCCC" alt="Sequência de contribuições" />
+</p>
+
+---
 
 ## 📫 Bora conversar?
 
