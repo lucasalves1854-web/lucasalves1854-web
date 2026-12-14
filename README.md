@@ -39,7 +39,6 @@ Trabalho com conteúdos de:
 
 ## 🧭 Na coordenação
 
-
 - 📂 Projetos acadêmicos
 - 🎤 Palestras e eventos
 - 🏢 Visitas técnicas
@@ -47,6 +46,18 @@ Trabalho com conteúdos de:
 - 🧑‍🏫 Orientação acadêmica
 - 🚀 Apoio aos estudantes na busca por estágio
 
+## 🏆 Impacto na formação dos alunos
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Alunos%20formados-51-FF9900?style=for-the-badge&labelColor=232F3E" alt="51 alunos formados" />
+  <img src="https://img.shields.io/badge/Alunos%20em%20est%C3%A1gio%20BEEM-6-FF9900?style=for-the-badge&labelColor=232F3E" alt="6 alunos em estágio pelo BEEM" />
+  <img src="https://img.shields.io/badge/Visitas%20t%C3%A9cnicas-Oracle%20%7C%20GFT-FF9900?style=for-the-badge&labelColor=232F3E" alt="Visitas técnicas: Oracle e GFT" />
+</p>
+
+- 🎓 **51 alunos formados** nos cursos técnicos de Desenvolvimento de Sistemas e Ciência de Dados
+- 💼 **6 alunos encaminhados para estágio** pelo programa **BEEM**
+- 🏢 **Visitas técnicas** à **Oracle** e à **GFT do Brasil**, aproximando os alunos do mercado de tecnologia
+- 💡 **Projeto multidisciplinar "Empreendedorismo na Tecnologia"** — E.E. Major Telmo Coelho Filho
 ---
 
 ## 📜 Certificações e formação
