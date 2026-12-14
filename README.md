@@ -71,6 +71,12 @@ Trabalho com conteúdos de:
   <a href="https://www.credly.com/users/lucas-alves.c9820f20/badges"><img src="https://img.shields.io/badge/Ver%20todas%20no%20Credly-232F3E?style=for-the-badge&logo=credly&logoColor=FF9900" alt="Credly" /></a>
 </p>
 
+📚 Estudando agora
+
+ AWS Certified Solutions Architect – Associate — próximo passo na trilha AWS
+ 
+ Inteligência Artificial — aplicações práticas de IA na educação e na nuvem
+
 ---
 
 ## 🛠️ Ferramentas do dia a dia
