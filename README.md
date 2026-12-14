@@ -4,12 +4,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/lucas-alves-18ds/">
-    <img src="https://img.shields.io/badge/LinkedIn-232F3E?style=for-the-badge&logo=linkedin&logoColor=FF9900" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/lucasalves1854-web">
-    <img src="https://img.shields.io/badge/GitHub-232F3E?style=for-the-badge&logo=github&logoColor=FF9900" alt="GitHub" />
-  </a>
+  <a href="https://www.linkedin.com/in/lucas-alves-18ds/"><img src="https://img.shields.io/badge/LinkedIn-232F3E?style=for-the-badge&logo=linkedin&logoColor=FF9900" alt="LinkedIn" /></a>
+  <a href="https://www.credly.com/users/lucas-alves.c9820f20/badges"><img src="https://img.shields.io/badge/Credly-232F3E?style=for-the-badge&logo=credly&logoColor=FF9900" alt="Credly" /></a>
 </p>
 
 ---
