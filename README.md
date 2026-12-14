@@ -74,15 +74,34 @@ Trabalho com conteúdos de:
 <p align="center">
   <a href="https://www.credly.com/users/lucas-alves.c9820f20/badges"><img src="https://img.shields.io/badge/Ver%20todas%20no%20Credly-232F3E?style=for-the-badge&logo=credly&logoColor=FF9900" alt="Credly" /></a>
 </p>
+
 ---
 
 ## 🛠️ Ferramentas do dia a dia
 
+<p><b>☁️ Nuvem</b></p>
 <p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" alt="AWS" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS" />
+  <img src="https://img.shields.io/badge/AWS%20CLI-232F3E?style=for-the-badge" alt="AWS CLI" />
+</p>
+
+<p><b>🌐 Redes</b></p>
+<p>
+  <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-232F3E?style=for-the-badge&logo=cisco&logoColor=FF9900" alt="Cisco Packet Tracer" />
+</p>
+
+<p><b>📊 Dados e IA</b></p>
+<p>
+  <img src="https://img.shields.io/badge/Python-232F3E?style=for-the-badge&logo=python&logoColor=FF9900" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-232F3E?style=for-the-badge&logo=mysql&logoColor=FF9900" alt="SQL" />
+  <img src="https://img.shields.io/badge/Power%20BI-232F3E?style=for-the-badge" alt="Power BI" />
+</p>
+
+<p><b>🧰 Ferramentas</b></p>
+<p>
   <img src="https://img.shields.io/badge/Git-232F3E?style=for-the-badge&logo=git&logoColor=FF9900" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-232F3E?style=for-the-badge&logo=github&logoColor=FF9900" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-232F3E?style=for-the-badge&logo=visualstudiocode&logoColor=FF9900" alt="VS Code" />
+  <img src="https://img.shields.io/badge/VS%20Code-232F3E?style=for-the-badge" alt="VS Code" />
 </p>
 
 ---
