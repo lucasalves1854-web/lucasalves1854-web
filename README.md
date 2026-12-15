@@ -118,6 +118,16 @@ Trabalho com conteúdos de:
 </p>
 
 ---
+
+## 🚀 Projetos em destaque
+
+| Projeto | Descrição | Tecnologias | Links |
+|---|---|---|---|
+| **🏫 NewtonControl** | Sistema web de controle de estoque e distribuição de materiais escolares desenvolvido para a E.E. Prof. Newton Espírito Santo Ayres, com sincronização em nuvem e modo offline. | HTML5, CSS3, JavaScript, Firebase Firestore | [Código](https://github.com/lucasalves1854-web/newton-control) · [Demo](https://lucasalves1854-web.github.io/newton-control/) |
+| **☁️ Projetos AWS — Bootcamp GFT & DIO** | Laboratórios práticos de computação em nuvem e Infraestrutura como Código (IaC): diagramas de arquitetura, automação com Lambda + S3 e stacks em CloudFormation. | AWS, CloudFormation, YAML, Lambda, S3, EC2 | [Código](https://github.com/lucasalves1854-web/Projetos-GFT) |
+
+
+---
 ## 📈 Estatísticas no GitHub
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=lucasalves1854-web&show_icons=true&locale=pt-br&hide_border=true&bg_color=232F3E&title_color=FF9900&icon_color=FF9900&text_color=FFFFFF" alt="Estatísticas do GitHub" />
